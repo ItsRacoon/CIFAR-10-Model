@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# TensorFlow / Keras saved models
+*.h5
+*.pb
+*.ckpt
+saved_model/
+logs/
+
+# Datasets
+*.tar.gz
+*.zip
+*.npz
+*.csv
+*.jpg
+*.png
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Output files
+*.log
+*.out
+*.tmp
+
+# Generated test images / predictions
+test.jpg
+*.jpeg
+*.gif
+
+# PyCharm / JetBrains
+*.iml
